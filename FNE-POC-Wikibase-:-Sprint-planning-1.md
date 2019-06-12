@@ -1,4 +1,4 @@
-# FNE POC Wikibase : Sprint planning 1
+
 06/06/2019 
 ## Organisation du travail :
 Les journées consacrées au FNE par Maxime et Vincent seront typiquement le lundi et le mardi.
