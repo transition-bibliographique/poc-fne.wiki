@@ -17,7 +17,7 @@
 
 * [Le Fichier national d’entités : décryptage ](https://www.transition-bibliographique.fr/fne/fichier-national-entites/)
 
-* [MARC formats [information sur le site de l’IFLA](https://www.ifla.org/best-practice-for-national-bibliographic-agencies-in-a-digital-age/node/8818)
+* [MARC formats - information sur le site de l’IFLA](https://www.ifla.org/best-practice-for-national-bibliographic-agencies-in-a-digital-age/node/8818)
 
 * [ISO 2709:2008 Information et documentation -- Format pour l'échange d'information](https://www.iso.org/fr/standard/41319.html)
 
