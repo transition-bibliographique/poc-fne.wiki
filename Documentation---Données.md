@@ -6,4 +6,4 @@
 
 # Liens vers la documentation ABES sur les formats
 
-* [format de catalogage Unimarc des notices d'autorité](http://documentation.abes.fr/sudoc/formats/unma/index.htm#TOP)
+* [Format de catalogage Unimarc des notices d'autorité](http://documentation.abes.fr/sudoc/formats/unma/index.htm#TOP)
