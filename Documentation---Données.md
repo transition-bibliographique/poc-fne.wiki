@@ -9,7 +9,7 @@
 * [Format de catalogage Unimarc des notices d'autorité](http://documentation.abes.fr/sudoc/formats/unma/index.htm#TOP)
 
 # Références biblio dans l'annexe 1 du CCP POC-FNE
-[IFLA Library Reference Model (LRM), 2017 [accessible à l’adresse : (https://www.ifla.org/publications/node/11412)
+[IFLA Library Reference Model (LRM), 2017](https://www.ifla.org/publications/node/11412)
 
 * [Programme Transition bibliographique : des catalogues vers le web des données ](https://www.transition-bibliographique.fr/)
 
