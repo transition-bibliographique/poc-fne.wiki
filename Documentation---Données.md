@@ -7,6 +7,7 @@
 # Liens vers la documentation ABES sur les formats
 
 * [Format de catalogage Unimarc des notices d'autorité](http://documentation.abes.fr/sudoc/formats/unma/index.htm#TOP)
+* [Format d'échange des données d'autorité](http://www.abes.fr/Media/Fichiers/Sudoc-Fichiers/Produire-dans-le-Sudoc/format-d-echange-donnees-d-autorite)
 
 # Références biblio dans l'annexe 1 du CCP POC-FNE
 * [IFLA Library Reference Model (LRM), 2017](https://www.ifla.org/publications/node/11412)
