@@ -1,3 +1,7 @@
+# Liens vers les tableaux explicatifs des échantillons
+
+* [Personnes](https://drive.google.com/open?id=18430m9y9pXdbtXuMxpGPOTAQMZrAEXhY)
+
 # Liens vers la documentation BnF sur les formats
 
 * [Format INTERMARC de diffusion - présentation générale](https://www.bnf.fr/fr/format-intermarc-de-diffusion-presentation-generale)
