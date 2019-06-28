@@ -1,6 +1,7 @@
 # Liens vers les tableaux explicatifs des échantillons
 
 * [Personnes](https://drive.google.com/open?id=18430m9y9pXdbtXuMxpGPOTAQMZrAEXhY)
+* [Collectivités](https://drive.google.com/open?id=1k-oRH2ITREOAxwD6tqH_BiXnWjA52L8F)
 
 # Liens vers la documentation BnF sur les formats
 
