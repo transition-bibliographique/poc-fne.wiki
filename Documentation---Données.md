@@ -12,7 +12,7 @@ Personnes|388|457|476
 Collectivité|162|257|271
 Concepts|x|1628|1628
 Oeuvres|145|188|
-Lieux géographiques|165|373|
+Lieux géographiques|165|373|358
 Total|860|2903|
 
 # Formats
