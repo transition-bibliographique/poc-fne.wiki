@@ -11,9 +11,9 @@
 Personnes|388|457|476
 Collectivité|162|257|271
 Concepts|x|1628|1628
-Oeuvres|145|188|
+Oeuvres|145|188|222
 Lieux géographiques|165|373|358
-Total|860|2903|
+Total|860|2903|2955
 
 # Formats
 ## Liens vers la documentation BnF sur les formats
