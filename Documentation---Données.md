@@ -6,7 +6,7 @@
 * [Concepts](https://drive.google.com/open?id=1wnvVW4-_U60nWEoBqGRSsP6BNhXjhx9w)
 
 
-|ABES (notices)|BnF (notices)|Entités
+-|ABES (notices)|BnF (notices)|Entités
 -|-------------|-------------|-------
 Personnes|388|457|476
 Collectivité|162|257|271
